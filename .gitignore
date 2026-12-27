@@ -8,3 +8,5 @@ apps/demo/next-env.d.ts
 .DS_Store
 .devenv/
 .direnv/
+.den/.cache
+.den/.gc-root

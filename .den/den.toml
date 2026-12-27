@@ -1,0 +1,3 @@
+name = "openai-oauth"
+include = ["/workspace/common/main"]
+packages = ["nx.nodejs_24"]
