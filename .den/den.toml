@@ -1,3 +1,6 @@
 name = "openai-oauth"
-include = ["/workspace/common/main"]
+include = ["/workspace/common/main", "hub.typescript"]
 packages = ["nx.nodejs_24"]
+
+[envs]
+hub = "github:RogerNavelsaker/denhub"
